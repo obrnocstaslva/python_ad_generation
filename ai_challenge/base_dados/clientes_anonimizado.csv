@@ -1,0 +1,21 @@
+NomeCliente,Email,Feedback,Avaliacao,FaixaAvaliacao
+CLI_0001,e***@example.com,Ótimo serviço! Adorei mesmo os novos recursos.,5,Alta
+CLI_0002,l***@example.com,"A interface é um pouco confusa/travada, precisa melhorar.",3,Média
+CLI_0003,o***@example.com,Experiência terrível. O aplicativo trava com frequência.,1,Baixa
+CLI_0004,n***@example.com,"Bom no geral, mas o suporte ao cliente poderia ser mais rápido.",4,Alta
+CLI_0005,a***@example.com,Não estou satisfeito. Faltam funcionalidades essenciais.,2,Baixa
+CLI_0006,s***@example.com,Produto incrível! Recomendo fortemente para todos.,5,Alta
+CLI_0007,j***@example.com,"Experiência mediana, nada de especial.",3,Média
+CLI_0008,i***@example.com,Desempenho muito ruim. Extremamente frustrado.,1,Baixa
+CLI_0009,l***@example.com,"Equipe prestativa, resolveu meu problema rapidamente.",4,Alta
+CLI_0010,m***@example.com,Poderia ser melhor. Anúncios demais.,2,Baixa
+CLI_0011,e***@example.com,Fantástico! Superou minhas expectativas.,5,Alta
+CLI_0012,c***@example.com,"Aplicativo razoável, mas tem alguns bugs.",3,Média
+CLI_0013,a***@example.com,Pior serviço de todos. Não vou usar novamente.,1,Baixa
+CLI_0014,h***@example.com,Desempenho sólido e fácil de navegar.,4,Alta
+CLI_0015,e***@example.com,Decepcionado com a atualização recente.,2,Baixa
+CLI_0016,a***@example.com,Adoro! Funciona perfeitamente em todos os dispositivos.,5,Alta
+CLI_0017,e***@example.com,"OK, atende às necessidades básicas.",3,Média
+CLI_0018,s***@example.com,Atrasos inaceitáveis no tempo de resposta.,1,Baixa
+CLI_0019,g***@example.com,Ótimo custo-benefício.,4,Alta
+CLI_0020,c***@example.com,Precisa de muito trabalho. Layout confuso.,2,Baixa
